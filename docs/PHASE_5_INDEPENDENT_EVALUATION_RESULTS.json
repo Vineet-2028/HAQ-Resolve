@@ -1,0 +1,137 @@
+{
+  "corpusVersion": "2.0.0",
+  "frozenDataset": "independent-synthetic.jsonl",
+  "sha256": "aa1953373a65ec7747e5443e55edb3d8ee19d22fc0a68f2dcbd0dc8b12b37462",
+  "authoredIndependentlyFromV1": true,
+  "provenance": "Internally authored synthetic English, Hindi, and Hinglish text cases; not native-speaker reviewed. This is a frozen parser diagnostic split, not evidence of independent native-language generalization or speech accuracy.",
+  "heldoutCases": 60,
+  "casesPerLanguage": {
+    "hindi": 20,
+    "hinglish": 20,
+    "english": 20
+  },
+  "exactNearDuplicatePairs": 0,
+  "byLanguage": [
+    {
+      "language": "hindi",
+      "total": 20,
+      "correct": 20,
+      "accuracy": 1,
+      "byTask": {
+        "complaint": {
+          "total": 3,
+          "correct": 3
+        },
+        "status": {
+          "total": 3,
+          "correct": 3
+        },
+        "digital": {
+          "total": 3,
+          "correct": 3
+        },
+        "helper": {
+          "total": 3,
+          "correct": 3
+        },
+        "outcome": {
+          "total": 3,
+          "correct": 3
+        },
+        "control": {
+          "total": 3,
+          "correct": 3
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        },
+        "correction": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "hinglish",
+      "total": 20,
+      "correct": 20,
+      "accuracy": 1,
+      "byTask": {
+        "complaint": {
+          "total": 3,
+          "correct": 3
+        },
+        "status": {
+          "total": 3,
+          "correct": 3
+        },
+        "digital": {
+          "total": 3,
+          "correct": 3
+        },
+        "helper": {
+          "total": 3,
+          "correct": 3
+        },
+        "outcome": {
+          "total": 3,
+          "correct": 3
+        },
+        "control": {
+          "total": 3,
+          "correct": 3
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        },
+        "correction": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "english",
+      "total": 20,
+      "correct": 20,
+      "accuracy": 1,
+      "byTask": {
+        "complaint": {
+          "total": 3,
+          "correct": 3
+        },
+        "status": {
+          "total": 3,
+          "correct": 3
+        },
+        "digital": {
+          "total": 3,
+          "correct": 3
+        },
+        "helper": {
+          "total": 3,
+          "correct": 3
+        },
+        "outcome": {
+          "total": 3,
+          "correct": 3
+        },
+        "control": {
+          "total": 3,
+          "correct": 3
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        },
+        "correction": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    }
+  ],
+  "errors": []
+}

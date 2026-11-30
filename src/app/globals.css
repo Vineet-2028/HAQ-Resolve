@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f6f8f7;
+  --bg-card: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --accent-primary: #0f766e;
+  --accent-hover: #115e59;
+  --border-subtle: #cbd5e1;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family:
+    "Noto Sans Devanagari",
+    "Kohinoor Devanagari",
+    "Nirmala UI",
+    "Mangal",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  outline: 3px solid #0f766e;
+  outline-offset: 2px;
+}

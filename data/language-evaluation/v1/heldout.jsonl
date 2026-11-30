@@ -1,0 +1,40 @@
+{"id":"hi-ho-01","language":"hindi","split":"heldout","text":"मेरी पेंशन कई माह से अटकी है","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"complaint","expected":"delayed_pension"}
+{"id":"hi-ho-02","language":"hindi","split":"heldout","text":"पेमेंट स्टेटस अब तक नहीं चेक किया","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"status","expected":"no"}
+{"id":"hi-ho-03","language":"hindi","split":"heldout","text":"मोबाइल से काम करना मेरे लिए मुश्किल है","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"digital","expected":"no"}
+{"id":"hi-ho-04","language":"hindi","split":"heldout","text":"मेरे साथ मदद करने वाला कोई नहीं है","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"helper","expected":"no"}
+{"id":"hi-ho-05","language":"hindi","split":"heldout","text":"कल मौसम अच्छा था","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"unrelated","expected":"unrelated"}
+{"id":"en-ho-01","language":"hinglish","split":"heldout","text":"pension ki kist do mahine se atki hai","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"complaint","expected":"delayed_pension"}
+{"id":"en-ho-02","language":"hinglish","split":"heldout","text":"payment status maine abhi tak nahi dekha","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"status","expected":"no"}
+{"id":"en-ho-03","language":"hinglish","split":"heldout","text":"mobile chalana mushkil lagta hai","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"digital","expected":"no"}
+{"id":"en-ho-04","language":"hinglish","split":"heldout","text":"mera koi trusted helper nahi hai","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"helper","expected":"no"}
+{"id":"en-ho-05","language":"hinglish","split":"heldout","text":"aaj mausam bahut achha hai","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"unrelated","expected":"unrelated"}
+{"id":"bho-ho-01","language":"bhojpuri","split":"heldout","text":"हमार पेंशन कई महीना से नइखे आइल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"complaint","expected":"delayed_pension"}
+{"id":"bho-ho-02","language":"bhojpuri","split":"heldout","text":"पेमेंट के हाल अबहीं ले ना देखनी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"status","expected":"no"}
+{"id":"bho-ho-03","language":"bhojpuri","split":"heldout","text":"मोबाइल चलावे में हमके दिक्कत होला","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"digital","expected":"no"}
+{"id":"bho-ho-04","language":"bhojpuri","split":"heldout","text":"हमरा साथ देवे वाला केहू नइखे","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"helper","expected":"no"}
+{"id":"bho-ho-05","language":"bhojpuri","split":"heldout","text":"आज बाजार में भीड़ बहुत रहे","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"unrelated","expected":"unrelated"}
+{"id":"mai-ho-01","language":"maithili","split":"heldout","text":"हमर पेंशन दू मास सँ नै भेटल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"complaint","expected":"delayed_pension"}
+{"id":"mai-ho-02","language":"maithili","split":"heldout","text":"भुगतानक स्थिति एखन धरि नहि तकलहुँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"status","expected":"no"}
+{"id":"mai-ho-03","language":"maithili","split":"heldout","text":"मोबाइल पर काज करब कठिन लगैत अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"digital","expected":"no"}
+{"id":"mai-ho-04","language":"maithili","split":"heldout","text":"हमरा संग मदद करय लेल केओ नहि अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"helper","expected":"no"}
+{"id":"mai-ho-05","language":"maithili","split":"heldout","text":"आइ बहुत नीक मौसम अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"unrelated","expected":"unrelated"}
+{"id":"mag-ho-01","language":"magahi","split":"heldout","text":"हमर पेंशन दू महीना से नय मिलल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"complaint","expected":"delayed_pension"}
+{"id":"mag-ho-02","language":"magahi","split":"heldout","text":"पेमेंट के हाल अबहीं तक नय देखनी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"status","expected":"no"}
+{"id":"mag-ho-03","language":"magahi","split":"heldout","text":"मोबाइल से काम करे में परेशानी होवऽ हई","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"digital","expected":"no"}
+{"id":"mag-ho-04","language":"magahi","split":"heldout","text":"हमरा सहारा देवे खातिर परिवार के कोई सदस्य उपलब्ध नइखे","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"helper","expected":"no"}
+{"id":"mag-ho-05","language":"magahi","split":"heldout","text":"आज हम बाजार से सब्जी लाए","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"unrelated","expected":"unrelated"}
+{"id":"ang-ho-01","language":"angika","split":"heldout","text":"हमर पेंशन दू महीना स नै मिललै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"complaint","expected":"delayed_pension"}
+{"id":"ang-ho-02","language":"angika","split":"heldout","text":"पेमेंट के हाल एखन तक नै देखलियै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"status","expected":"no"}
+{"id":"ang-ho-03","language":"angika","split":"heldout","text":"मोबाइल से काम करै में दिक्कत छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"digital","expected":"no"}
+{"id":"ang-ho-04","language":"angika","split":"heldout","text":"हमरा मदद करै वाला कोई नै छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"helper","expected":"no"}
+{"id":"ang-ho-05","language":"angika","split":"heldout","text":"साँझ में हम बाजार गेल रही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"unrelated","expected":"unrelated"}
+{"id":"baj-ho-01","language":"bajjika","split":"heldout","text":"हमर पेंशन दू महीना से नै मिलल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"complaint","expected":"delayed_pension"}
+{"id":"baj-ho-02","language":"bajjika","split":"heldout","text":"पेमेंट स्टेटस एखन तक नै देखनी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"status","expected":"no"}
+{"id":"baj-ho-03","language":"bajjika","split":"heldout","text":"मोबाइल चलावे में हमरा कठिनाई होइत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"digital","expected":"no"}
+{"id":"baj-ho-04","language":"bajjika","split":"heldout","text":"हमरा भरोसे के मददगार केओ नै छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"helper","expected":"no"}
+{"id":"baj-ho-05","language":"bajjika","split":"heldout","text":"हम सबेरे खेत पर गेल रही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"unrelated","expected":"unrelated"}
+{"id":"en-ho-01b","language":"english","split":"heldout","text":"My pension has been delayed for two months","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"complaint","expected":"delayed_pension"}
+{"id":"en-ho-02b","language":"english","split":"heldout","text":"I have not checked the payment status yet","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"status","expected":"no"}
+{"id":"en-ho-03b","language":"english","split":"heldout","text":"Using my phone for online tasks is difficult","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"digital","expected":"no"}
+{"id":"en-ho-04b","language":"english","split":"heldout","text":"There is no trusted person available to assist me","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"helper","expected":"no"}
+{"id":"en-ho-05b","language":"english","split":"heldout","text":"The bus was late this morning","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"unrelated","expected":"unrelated"}

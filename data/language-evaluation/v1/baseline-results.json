@@ -1,0 +1,246 @@
+{
+  "corpusVersion": "1.0.0",
+  "generatedAt": "2026-11-28T07:47:40.818Z",
+  "provenance": "All development and held-out examples are synthetic, internally authored, and not native-speaker reviewed. No speech or generalization claim is made from the dictionary development split.",
+  "developmentCounts": {
+    "hindi": 30,
+    "hinglish": 30,
+    "bhojpuri": 30,
+    "maithili": 30,
+    "magahi": 30,
+    "angika": 30,
+    "bajjika": 30,
+    "english": 30
+  },
+  "heldout": [
+    {
+      "language": "hindi",
+      "total": 5,
+      "correct": 4,
+      "accuracy": 0.8,
+      "byTask": {
+        "complaint": {
+          "total": 1,
+          "correct": 1
+        },
+        "status": {
+          "total": 1,
+          "correct": 1
+        },
+        "digital": {
+          "total": 1,
+          "correct": 1
+        },
+        "helper": {
+          "total": 1,
+          "correct": 0
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "hinglish",
+      "total": 5,
+      "correct": 2,
+      "accuracy": 0.4,
+      "byTask": {
+        "complaint": {
+          "total": 1,
+          "correct": 0
+        },
+        "status": {
+          "total": 1,
+          "correct": 1
+        },
+        "digital": {
+          "total": 1,
+          "correct": 0
+        },
+        "helper": {
+          "total": 1,
+          "correct": 0
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "bhojpuri",
+      "total": 5,
+      "correct": 3,
+      "accuracy": 0.6,
+      "byTask": {
+        "complaint": {
+          "total": 1,
+          "correct": 0
+        },
+        "status": {
+          "total": 1,
+          "correct": 1
+        },
+        "digital": {
+          "total": 1,
+          "correct": 1
+        },
+        "helper": {
+          "total": 1,
+          "correct": 0
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "maithili",
+      "total": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "byTask": {
+        "complaint": {
+          "total": 1,
+          "correct": 0
+        },
+        "status": {
+          "total": 1,
+          "correct": 0
+        },
+        "digital": {
+          "total": 1,
+          "correct": 0
+        },
+        "helper": {
+          "total": 1,
+          "correct": 0
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "magahi",
+      "total": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "byTask": {
+        "complaint": {
+          "total": 1,
+          "correct": 0
+        },
+        "status": {
+          "total": 1,
+          "correct": 0
+        },
+        "digital": {
+          "total": 1,
+          "correct": 0
+        },
+        "helper": {
+          "total": 1,
+          "correct": 0
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "angika",
+      "total": 5,
+      "correct": 2,
+      "accuracy": 0.4,
+      "byTask": {
+        "complaint": {
+          "total": 1,
+          "correct": 0
+        },
+        "status": {
+          "total": 1,
+          "correct": 0
+        },
+        "digital": {
+          "total": 1,
+          "correct": 1
+        },
+        "helper": {
+          "total": 1,
+          "correct": 0
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "bajjika",
+      "total": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "byTask": {
+        "complaint": {
+          "total": 1,
+          "correct": 0
+        },
+        "status": {
+          "total": 1,
+          "correct": 0
+        },
+        "digital": {
+          "total": 1,
+          "correct": 0
+        },
+        "helper": {
+          "total": 1,
+          "correct": 0
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 1
+        }
+      }
+    },
+    {
+      "language": "english",
+      "total": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "byTask": {
+        "complaint": {
+          "total": 1,
+          "correct": 1
+        },
+        "status": {
+          "total": 1,
+          "correct": 0
+        },
+        "digital": {
+          "total": 1,
+          "correct": 0
+        },
+        "helper": {
+          "total": 1,
+          "correct": 0
+        },
+        "unrelated": {
+          "total": 1,
+          "correct": 0
+        }
+      }
+    }
+  ],
+  "heldoutCases": 40,
+  "exactSplitDuplicates": 0,
+  "nearDuplicatePairs": 0,
+  "speechRecordings": 0,
+  "perLanguageSpeechMetrics": null
+}

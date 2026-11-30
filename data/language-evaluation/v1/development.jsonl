@@ -1,0 +1,240 @@
+{"id":"hindi-dev-01","language":"hindi","split":"development","text":"मेरी पेंशन नहीं आई","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"hindi-dev-02","language":"hindi","split":"development","text":"पेंशन नहीं मिल रही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"hindi-dev-03","language":"hindi","split":"development","text":"हाँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"hindi-dev-04","language":"hindi","split":"development","text":"जी हाँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"hindi-dev-05","language":"hindi","split":"development","text":"नहीं","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"hindi-dev-06","language":"hindi","split":"development","text":"ना","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"hindi-dev-07","language":"hindi","split":"development","text":"पता नहीं","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unknown"}
+{"id":"hindi-dev-08","language":"hindi","split":"development","text":"शायद","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"uncertain"}
+{"id":"hindi-dev-09","language":"hindi","split":"development","text":"पेंशन बंद हो गई","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_stopped"}
+{"id":"hindi-dev-10","language":"hindi","split":"development","text":"पूरी पेंशन नहीं आई","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"partial_payment"}
+{"id":"hindi-dev-11","language":"hindi","split":"development","text":"पेमेंट स्टेटस चेक किया","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_checked"}
+{"id":"hindi-dev-12","language":"hindi","split":"development","text":"स्टेटस नहीं देखा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_not_checked"}
+{"id":"hindi-dev-13","language":"hindi","split":"development","text":"मुझे नहीं पता स्टेटस देखा था या नहीं","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_unknown"}
+{"id":"hindi-dev-14","language":"hindi","split":"development","text":"स्टेटस में भुगतान लंबित दिखा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_pending"}
+{"id":"hindi-dev-15","language":"hindi","split":"development","text":"स्टेटस में भुगतान सफल दिखा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_paid"}
+{"id":"hindi-dev-16","language":"hindi","split":"development","text":"भुगतान असफल दिखा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_failed"}
+{"id":"hindi-dev-17","language":"hindi","split":"development","text":"भुगतान अस्वीकार दिखा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_rejected"}
+{"id":"hindi-dev-18","language":"hindi","split":"development","text":"बैंक में भुगतान की समस्या है","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"bank_problem"}
+{"id":"hindi-dev-19","language":"hindi","split":"development","text":"जीवन प्रमाण में दिक्कत है","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"life_verification_problem"}
+{"id":"hindi-dev-20","language":"hindi","split":"development","text":"मेरी शिकायत का समाधान नहीं हुआ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unresolved_grievance"}
+{"id":"hindi-dev-21","language":"hindi","split":"development","text":"मुझे मोबाइल चलाना नहीं आता","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_no"}
+{"id":"hindi-dev-22","language":"hindi","split":"development","text":"मैं मोबाइल से कर सकता हूँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_yes"}
+{"id":"hindi-dev-23","language":"hindi","split":"development","text":"मुझे मोबाइल पर करना नहीं आता, पता नहीं कैसे","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_unsure"}
+{"id":"hindi-dev-24","language":"hindi","split":"development","text":"मेरा बेटा मेरी मदद कर सकता है","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_yes"}
+{"id":"hindi-dev-25","language":"hindi","split":"development","text":"मेरे पास कोई मदद करने वाला नहीं है","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_no"}
+{"id":"hindi-dev-26","language":"hindi","split":"development","text":"मुझे सरकारी सहायता चाहिए","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_official"}
+{"id":"hindi-dev-27","language":"hindi","split":"development","text":"मुझे मदद नहीं चाहिए","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_declined"}
+{"id":"hindi-dev-28","language":"hindi","split":"development","text":"मैं खुद करना चाहता हूँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_self"}
+{"id":"hindi-dev-29","language":"hindi","split":"development","text":"हाँ सरकारी पोर्टल खोलें","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_consent"}
+{"id":"hindi-dev-30","language":"hindi","split":"development","text":"अभी पोर्टल मत खोलिए","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_refusal"}
+{"id":"hinglish-dev-01","language":"hinglish","split":"development","text":"meri pension teen mahine se nahi aayi","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"hinglish-dev-02","language":"hinglish","split":"development","text":"pension nahi mil rahi","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"hinglish-dev-03","language":"hinglish","split":"development","text":"haan","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"hinglish-dev-04","language":"hinglish","split":"development","text":"ji haan","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"hinglish-dev-05","language":"hinglish","split":"development","text":"nahi","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"hinglish-dev-06","language":"hinglish","split":"development","text":"nahin","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"hinglish-dev-07","language":"hinglish","split":"development","text":"pata nahi","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unknown"}
+{"id":"hinglish-dev-08","language":"hinglish","split":"development","text":"shayad","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"uncertain"}
+{"id":"hinglish-dev-09","language":"hinglish","split":"development","text":"pension band ho gayi","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_stopped"}
+{"id":"hinglish-dev-10","language":"hinglish","split":"development","text":"poora payment nahi aaya","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"partial_payment"}
+{"id":"hinglish-dev-11","language":"hinglish","split":"development","text":"payment status check kiya","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_checked"}
+{"id":"hinglish-dev-12","language":"hinglish","split":"development","text":"status nahi dekha","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_not_checked"}
+{"id":"hinglish-dev-13","language":"hinglish","split":"development","text":"pata nahi status check kiya tha ya nahi","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_unknown"}
+{"id":"hinglish-dev-14","language":"hinglish","split":"development","text":"status pending dikha","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_pending"}
+{"id":"hinglish-dev-15","language":"hinglish","split":"development","text":"payment successful dikha","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_paid"}
+{"id":"hinglish-dev-16","language":"hinglish","split":"development","text":"payment fail dikh raha","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_failed"}
+{"id":"hinglish-dev-17","language":"hinglish","split":"development","text":"payment reject hua","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_rejected"}
+{"id":"hinglish-dev-18","language":"hinglish","split":"development","text":"bank mein DBT issue hai","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"bank_problem"}
+{"id":"hinglish-dev-19","language":"hinglish","split":"development","text":"life certificate mein problem hai","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"life_verification_problem"}
+{"id":"hinglish-dev-20","language":"hinglish","split":"development","text":"complaint resolve nahi hua","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unresolved_grievance"}
+{"id":"hinglish-dev-21","language":"hinglish","split":"development","text":"mobile chalana nahi aata","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_no"}
+{"id":"hinglish-dev-22","language":"hinglish","split":"development","text":"main mobile se kar lunga","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_yes"}
+{"id":"hinglish-dev-23","language":"hinglish","split":"development","text":"mobile ka sure nahi hoon","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_unsure"}
+{"id":"hinglish-dev-24","language":"hinglish","split":"development","text":"mera beta help kar sakta hai","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_yes"}
+{"id":"hinglish-dev-25","language":"hinglish","split":"development","text":"koi helper nahi hai","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_no"}
+{"id":"hinglish-dev-26","language":"hinglish","split":"development","text":"mujhe official help chahiye","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_official"}
+{"id":"hinglish-dev-27","language":"hinglish","split":"development","text":"mujhe help nahi chahiye","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_declined"}
+{"id":"hinglish-dev-28","language":"hinglish","split":"development","text":"main khud try karunga","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_self"}
+{"id":"hinglish-dev-29","language":"hinglish","split":"development","text":"haan portal open karo","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_consent"}
+{"id":"hinglish-dev-30","language":"hinglish","split":"development","text":"abhi portal mat kholo","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_refusal"}
+{"id":"bhojpuri-dev-01","language":"bhojpuri","split":"development","text":"हमार पेंशन तीन महीना से नइखे आइल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"bhojpuri-dev-02","language":"bhojpuri","split":"development","text":"पेंशन नइखे मिलत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"bhojpuri-dev-03","language":"bhojpuri","split":"development","text":"हँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"bhojpuri-dev-04","language":"bhojpuri","split":"development","text":"हाँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"bhojpuri-dev-05","language":"bhojpuri","split":"development","text":"ना","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"bhojpuri-dev-06","language":"bhojpuri","split":"development","text":"नइखे","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"bhojpuri-dev-07","language":"bhojpuri","split":"development","text":"हमरा नइखे मालूम","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unknown"}
+{"id":"bhojpuri-dev-08","language":"bhojpuri","split":"development","text":"शायद","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"uncertain"}
+{"id":"bhojpuri-dev-09","language":"bhojpuri","split":"development","text":"पेंशन बंद हो गइल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_stopped"}
+{"id":"bhojpuri-dev-10","language":"bhojpuri","split":"development","text":"पूरा पइसा नइखे मिलल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"partial_payment"}
+{"id":"bhojpuri-dev-11","language":"bhojpuri","split":"development","text":"पेमेंट के स्टेटस देखनी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_checked"}
+{"id":"bhojpuri-dev-12","language":"bhojpuri","split":"development","text":"स्टेटस नइखी देखले","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_not_checked"}
+{"id":"bhojpuri-dev-13","language":"bhojpuri","split":"development","text":"हमरा मालूम नइखे स्टेटस देखनी कि ना","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_unknown"}
+{"id":"bhojpuri-dev-14","language":"bhojpuri","split":"development","text":"भुगतान बाकी देखावत बा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_pending"}
+{"id":"bhojpuri-dev-15","language":"bhojpuri","split":"development","text":"भुगतान सफल देखावत बा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_paid"}
+{"id":"bhojpuri-dev-16","language":"bhojpuri","split":"development","text":"पेमेंट फेल देखावत बा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_failed"}
+{"id":"bhojpuri-dev-17","language":"bhojpuri","split":"development","text":"पेमेंट रिजेक्ट हो गइल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_rejected"}
+{"id":"bhojpuri-dev-18","language":"bhojpuri","split":"development","text":"बैंक में डीबीटी के दिक्कत बा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"bank_problem"}
+{"id":"bhojpuri-dev-19","language":"bhojpuri","split":"development","text":"जीवन प्रमाण में दिक्कत बा","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"life_verification_problem"}
+{"id":"bhojpuri-dev-20","language":"bhojpuri","split":"development","text":"शिकायत के सुनवाई नइखे भइल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unresolved_grievance"}
+{"id":"bhojpuri-dev-21","language":"bhojpuri","split":"development","text":"मोबाइल चलावे ना आवेला","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_no"}
+{"id":"bhojpuri-dev-22","language":"bhojpuri","split":"development","text":"हम मोबाइल से कर लेब","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_yes"}
+{"id":"bhojpuri-dev-23","language":"bhojpuri","split":"development","text":"हमरा मोबाइल पर करे के ठीक से मालूम नइखे","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_unsure"}
+{"id":"bhojpuri-dev-24","language":"bhojpuri","split":"development","text":"हमार बेटा मदद कर सकेला","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_yes"}
+{"id":"bhojpuri-dev-25","language":"bhojpuri","split":"development","text":"हमरा केहू मदद करे वाला नइखे","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_no"}
+{"id":"bhojpuri-dev-26","language":"bhojpuri","split":"development","text":"हम सरकारी मदद चाहतानी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_official"}
+{"id":"bhojpuri-dev-27","language":"bhojpuri","split":"development","text":"हमरा मदद नइखे चाहीं","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_declined"}
+{"id":"bhojpuri-dev-28","language":"bhojpuri","split":"development","text":"हम खुद करब","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_self"}
+{"id":"bhojpuri-dev-29","language":"bhojpuri","split":"development","text":"हाँ सरकारी पोर्टल खोलीं","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_consent"}
+{"id":"bhojpuri-dev-30","language":"bhojpuri","split":"development","text":"अभी पोर्टल मत खोलीं","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_refusal"}
+{"id":"maithili-dev-01","language":"maithili","split":"development","text":"हमर पेंशन तीन मास सँ नहि आएल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"maithili-dev-02","language":"maithili","split":"development","text":"पेंशन नहि भेटैत अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"maithili-dev-03","language":"maithili","split":"development","text":"हँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"maithili-dev-04","language":"maithili","split":"development","text":"अहाँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"maithili-dev-05","language":"maithili","split":"development","text":"नहि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"maithili-dev-06","language":"maithili","split":"development","text":"नै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"maithili-dev-07","language":"maithili","split":"development","text":"हमरा नहि बुझल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unknown"}
+{"id":"maithili-dev-08","language":"maithili","split":"development","text":"संभवतः","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"uncertain"}
+{"id":"maithili-dev-09","language":"maithili","split":"development","text":"पेंशन बंद भऽ गेल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_stopped"}
+{"id":"maithili-dev-10","language":"maithili","split":"development","text":"पूरा पइसा नहि भेटल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"partial_payment"}
+{"id":"maithili-dev-11","language":"maithili","split":"development","text":"पेमेंट स्टेटस देखलहुँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_checked"}
+{"id":"maithili-dev-12","language":"maithili","split":"development","text":"स्टेटस नहि देखलहुँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_not_checked"}
+{"id":"maithili-dev-13","language":"maithili","split":"development","text":"हमरा नहि बुझल अछि स्टेटस देखलहुँ कि नहि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_unknown"}
+{"id":"maithili-dev-14","language":"maithili","split":"development","text":"भुगतान लंबित देखाइत अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_pending"}
+{"id":"maithili-dev-15","language":"maithili","split":"development","text":"भुगतान सफल देखाइत अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_paid"}
+{"id":"maithili-dev-16","language":"maithili","split":"development","text":"पेमेंट असफल देखाइत अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_failed"}
+{"id":"maithili-dev-17","language":"maithili","split":"development","text":"पेमेंट अस्वीकृत देखाइत अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_rejected"}
+{"id":"maithili-dev-18","language":"maithili","split":"development","text":"बैंक डीबीटी में समस्या अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"bank_problem"}
+{"id":"maithili-dev-19","language":"maithili","split":"development","text":"जीवन प्रमाण में समस्या अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"life_verification_problem"}
+{"id":"maithili-dev-20","language":"maithili","split":"development","text":"शिकायतक समाधान नहि भेल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unresolved_grievance"}
+{"id":"maithili-dev-21","language":"maithili","split":"development","text":"मोबाइल चलाबय नहि अबैत अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_no"}
+{"id":"maithili-dev-22","language":"maithili","split":"development","text":"हम मोबाइल सँ कऽ सकैत छी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_yes"}
+{"id":"maithili-dev-23","language":"maithili","split":"development","text":"मोबाइल पर करबाक बारे में निश्चित नहि छी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_unsure"}
+{"id":"maithili-dev-24","language":"maithili","split":"development","text":"हमर बेटा मदद कऽ सकैत अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_yes"}
+{"id":"maithili-dev-25","language":"maithili","split":"development","text":"हमरा मदद करय वाला केओ नहि अछि","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_no"}
+{"id":"maithili-dev-26","language":"maithili","split":"development","text":"सरकारी सहायता चाही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_official"}
+{"id":"maithili-dev-27","language":"maithili","split":"development","text":"हमरा सहायता नहि चाही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_declined"}
+{"id":"maithili-dev-28","language":"maithili","split":"development","text":"हम अपने कऽ लेब","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_self"}
+{"id":"maithili-dev-29","language":"maithili","split":"development","text":"हाँ सरकारी पोर्टल खोलू","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_consent"}
+{"id":"maithili-dev-30","language":"maithili","split":"development","text":"अखन पोर्टल नहि खोलू","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_refusal"}
+{"id":"magahi-dev-01","language":"magahi","split":"development","text":"हमर पेंशन तीन महीना से नय आयल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"magahi-dev-02","language":"magahi","split":"development","text":"पेंशन नय मिल रहल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"magahi-dev-03","language":"magahi","split":"development","text":"हाँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"magahi-dev-04","language":"magahi","split":"development","text":"हँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"magahi-dev-05","language":"magahi","split":"development","text":"नय","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"magahi-dev-06","language":"magahi","split":"development","text":"नइ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"magahi-dev-07","language":"magahi","split":"development","text":"हमरा नय पता","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unknown"}
+{"id":"magahi-dev-08","language":"magahi","split":"development","text":"शायद","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"uncertain"}
+{"id":"magahi-dev-09","language":"magahi","split":"development","text":"पेंशन बंद हो गेल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_stopped"}
+{"id":"magahi-dev-10","language":"magahi","split":"development","text":"पूरा पइसा नय मिलल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"partial_payment"}
+{"id":"magahi-dev-11","language":"magahi","split":"development","text":"पेमेंट के स्टेटस देखनी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_checked"}
+{"id":"magahi-dev-12","language":"magahi","split":"development","text":"स्टेटस नय देखनी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_not_checked"}
+{"id":"magahi-dev-13","language":"magahi","split":"development","text":"हमरा नय पता स्टेटस देखनी कि नय","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_unknown"}
+{"id":"magahi-dev-14","language":"magahi","split":"development","text":"भुगतान लंबित दिख रहल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_pending"}
+{"id":"magahi-dev-15","language":"magahi","split":"development","text":"भुगतान सफल दिख रहल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_paid"}
+{"id":"magahi-dev-16","language":"magahi","split":"development","text":"पेमेंट फेल दिख रहल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_failed"}
+{"id":"magahi-dev-17","language":"magahi","split":"development","text":"पेमेंट रिजेक्ट हो गेल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_rejected"}
+{"id":"magahi-dev-18","language":"magahi","split":"development","text":"बैंक में डीबीटी के दिक्कत हई","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"bank_problem"}
+{"id":"magahi-dev-19","language":"magahi","split":"development","text":"जीवन प्रमाण में दिक्कत हई","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"life_verification_problem"}
+{"id":"magahi-dev-20","language":"magahi","split":"development","text":"शिकायत के हल नय भेल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unresolved_grievance"}
+{"id":"magahi-dev-21","language":"magahi","split":"development","text":"मोबाइल चलावे नय आवे","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_no"}
+{"id":"magahi-dev-22","language":"magahi","split":"development","text":"हम मोबाइल से कर लेब","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_yes"}
+{"id":"magahi-dev-23","language":"magahi","split":"development","text":"मोबाइल से कैसे करी, नय पता","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_unsure"}
+{"id":"magahi-dev-24","language":"magahi","split":"development","text":"हमर बेटा मदद कर देतई","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_yes"}
+{"id":"magahi-dev-25","language":"magahi","split":"development","text":"हमरा मदद करे वाला केऊ नय हई","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_no"}
+{"id":"magahi-dev-26","language":"magahi","split":"development","text":"सरकारी मदद चाही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_official"}
+{"id":"magahi-dev-27","language":"magahi","split":"development","text":"हमरा मदद नय चाही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_declined"}
+{"id":"magahi-dev-28","language":"magahi","split":"development","text":"हम खुद कर लेब","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_self"}
+{"id":"magahi-dev-29","language":"magahi","split":"development","text":"हाँ सरकारी पोर्टल खोलऽ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_consent"}
+{"id":"magahi-dev-30","language":"magahi","split":"development","text":"अभी पोर्टल नय खोलऽ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_refusal"}
+{"id":"angika-dev-01","language":"angika","split":"development","text":"हमर पेंशन तीन महीना स नै आयल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"angika-dev-02","language":"angika","split":"development","text":"पेंशन नै मिलै छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"angika-dev-03","language":"angika","split":"development","text":"हाँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"angika-dev-04","language":"angika","split":"development","text":"हँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"angika-dev-05","language":"angika","split":"development","text":"नै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"angika-dev-06","language":"angika","split":"development","text":"नइ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"angika-dev-07","language":"angika","split":"development","text":"हमरा नै पता","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unknown"}
+{"id":"angika-dev-08","language":"angika","split":"development","text":"शायद","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"uncertain"}
+{"id":"angika-dev-09","language":"angika","split":"development","text":"पेंशन बंद हो गेलै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_stopped"}
+{"id":"angika-dev-10","language":"angika","split":"development","text":"पूरा पइसा नै मिललै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"partial_payment"}
+{"id":"angika-dev-11","language":"angika","split":"development","text":"पेमेंट के स्टेटस देखलियै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_checked"}
+{"id":"angika-dev-12","language":"angika","split":"development","text":"स्टेटस नै देखलियै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_not_checked"}
+{"id":"angika-dev-13","language":"angika","split":"development","text":"हमरा नै पता स्टेटस देखलियै कि नै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_unknown"}
+{"id":"angika-dev-14","language":"angika","split":"development","text":"भुगतान लंबित देखाइ छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_pending"}
+{"id":"angika-dev-15","language":"angika","split":"development","text":"भुगतान सफल देखाइ छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_paid"}
+{"id":"angika-dev-16","language":"angika","split":"development","text":"पेमेंट असफल देखाइ छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_failed"}
+{"id":"angika-dev-17","language":"angika","split":"development","text":"पेमेंट रिजेक्ट हो गेलै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_rejected"}
+{"id":"angika-dev-18","language":"angika","split":"development","text":"बैंक डीबीटी में दिक्कत छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"bank_problem"}
+{"id":"angika-dev-19","language":"angika","split":"development","text":"जीवन प्रमाण में दिक्कत छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"life_verification_problem"}
+{"id":"angika-dev-20","language":"angika","split":"development","text":"शिकायत के समाधान नै भेलै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unresolved_grievance"}
+{"id":"angika-dev-21","language":"angika","split":"development","text":"मोबाइल चलाय नै आबै छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_no"}
+{"id":"angika-dev-22","language":"angika","split":"development","text":"हम मोबाइल स कऽ लेबै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_yes"}
+{"id":"angika-dev-23","language":"angika","split":"development","text":"मोबाइल स कइसे करी, नै बुझै छी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_unsure"}
+{"id":"angika-dev-24","language":"angika","split":"development","text":"हमर बेटा मदद कऽ देतै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_yes"}
+{"id":"angika-dev-25","language":"angika","split":"development","text":"हमरा मदद करै वाला केऊ नै छै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_no"}
+{"id":"angika-dev-26","language":"angika","split":"development","text":"सरकारी मदद चाही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_official"}
+{"id":"angika-dev-27","language":"angika","split":"development","text":"हमरा मदद नै चाही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_declined"}
+{"id":"angika-dev-28","language":"angika","split":"development","text":"हम खुद कऽ लेबै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_self"}
+{"id":"angika-dev-29","language":"angika","split":"development","text":"हाँ सरकारी पोर्टल खोलू","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_consent"}
+{"id":"angika-dev-30","language":"angika","split":"development","text":"अखन पोर्टल नै खोलू","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_refusal"}
+{"id":"bajjika-dev-01","language":"bajjika","split":"development","text":"हमर पेंशन तीन महीना से नै अइल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"bajjika-dev-02","language":"bajjika","split":"development","text":"पेंशन नै मिल रहल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"bajjika-dev-03","language":"bajjika","split":"development","text":"हाँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"bajjika-dev-04","language":"bajjika","split":"development","text":"हँ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"bajjika-dev-05","language":"bajjika","split":"development","text":"नै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"bajjika-dev-06","language":"bajjika","split":"development","text":"नय","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"bajjika-dev-07","language":"bajjika","split":"development","text":"हमरा नै पता","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unknown"}
+{"id":"bajjika-dev-08","language":"bajjika","split":"development","text":"शायद","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"uncertain"}
+{"id":"bajjika-dev-09","language":"bajjika","split":"development","text":"पेंशन बंद हो गेल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_stopped"}
+{"id":"bajjika-dev-10","language":"bajjika","split":"development","text":"पूरा पइसा नै मिलल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"partial_payment"}
+{"id":"bajjika-dev-11","language":"bajjika","split":"development","text":"पेमेंट के स्टेटस देखनी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_checked"}
+{"id":"bajjika-dev-12","language":"bajjika","split":"development","text":"स्टेटस नै देखनी","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_not_checked"}
+{"id":"bajjika-dev-13","language":"bajjika","split":"development","text":"हमरा नै पता स्टेटस देखनी कि नै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_unknown"}
+{"id":"bajjika-dev-14","language":"bajjika","split":"development","text":"भुगतान लंबित देखाइत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_pending"}
+{"id":"bajjika-dev-15","language":"bajjika","split":"development","text":"भुगतान सफल देखाइत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_paid"}
+{"id":"bajjika-dev-16","language":"bajjika","split":"development","text":"पेमेंट फेल देखाइत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_failed"}
+{"id":"bajjika-dev-17","language":"bajjika","split":"development","text":"पेमेंट रिजेक्ट हो गेल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_rejected"}
+{"id":"bajjika-dev-18","language":"bajjika","split":"development","text":"बैंक में डीबीटी के दिक्कत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"bank_problem"}
+{"id":"bajjika-dev-19","language":"bajjika","split":"development","text":"जीवन प्रमाण में दिक्कत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"life_verification_problem"}
+{"id":"bajjika-dev-20","language":"bajjika","split":"development","text":"शिकायत के हल नै भेल","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unresolved_grievance"}
+{"id":"bajjika-dev-21","language":"bajjika","split":"development","text":"मोबाइल चलावे नै अबैत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_no"}
+{"id":"bajjika-dev-22","language":"bajjika","split":"development","text":"हम मोबाइल से कऽ लेब","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_yes"}
+{"id":"bajjika-dev-23","language":"bajjika","split":"development","text":"मोबाइल से कइसे करी, नै बुझाइ","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_unsure"}
+{"id":"bajjika-dev-24","language":"bajjika","split":"development","text":"हमर बेटा मदद कर सकत","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_yes"}
+{"id":"bajjika-dev-25","language":"bajjika","split":"development","text":"हमरा मदद करे वाला केओ नै","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_no"}
+{"id":"bajjika-dev-26","language":"bajjika","split":"development","text":"सरकारी मदद चाही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_official"}
+{"id":"bajjika-dev-27","language":"bajjika","split":"development","text":"हमरा मदद नै चाही","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_declined"}
+{"id":"bajjika-dev-28","language":"bajjika","split":"development","text":"हम खुद करब","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_self"}
+{"id":"bajjika-dev-29","language":"bajjika","split":"development","text":"हाँ सरकारी पोर्टल खोलू","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_consent"}
+{"id":"bajjika-dev-30","language":"bajjika","split":"development","text":"अभी पोर्टल नै खोलू","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_refusal"}
+{"id":"english-dev-01","language":"english","split":"development","text":"my pension has not arrived","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"english-dev-02","language":"english","split":"development","text":"I have not received my pension","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"pension_delay"}
+{"id":"english-dev-03","language":"english","split":"development","text":"yes","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"english-dev-04","language":"english","split":"development","text":"yeah","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"yes"}
+{"id":"english-dev-05","language":"english","split":"development","text":"no","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"no"}
+{"id":"english-dev-06","language":"english","split":"development","text":"I don't know","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unknown"}
+{"id":"english-dev-07","language":"english","split":"development","text":"maybe","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"uncertain"}
+{"id":"english-dev-08","language":"english","split":"development","text":"my pension payments stopped","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_stopped"}
+{"id":"english-dev-09","language":"english","split":"development","text":"I received only part of my pension","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"partial_payment"}
+{"id":"english-dev-10","language":"english","split":"development","text":"I checked the payment status","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_checked"}
+{"id":"english-dev-11","language":"english","split":"development","text":"I have not checked the status","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_not_checked"}
+{"id":"english-dev-12","language":"english","split":"development","text":"I do not know if I checked it","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"status_unknown"}
+{"id":"english-dev-13","language":"english","split":"development","text":"the status says payment is pending","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_pending"}
+{"id":"english-dev-14","language":"english","split":"development","text":"the status says payment was paid","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_paid"}
+{"id":"english-dev-15","language":"english","split":"development","text":"payment failed","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_failed"}
+{"id":"english-dev-16","language":"english","split":"development","text":"payment was rejected","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"payment_rejected"}
+{"id":"english-dev-17","language":"english","split":"development","text":"there is a bank or DBT problem","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"bank_problem"}
+{"id":"english-dev-18","language":"english","split":"development","text":"I have a life certificate problem","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"life_verification_problem"}
+{"id":"english-dev-19","language":"english","split":"development","text":"my grievance is unresolved","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"unresolved_grievance"}
+{"id":"english-dev-20","language":"english","split":"development","text":"I cannot use a mobile phone","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_no"}
+{"id":"english-dev-21","language":"english","split":"development","text":"I can do this on my phone","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_yes"}
+{"id":"english-dev-22","language":"english","split":"development","text":"I am not sure how to use the phone","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"mobile_unsure"}
+{"id":"english-dev-23","language":"english","split":"development","text":"my son can help me","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_yes"}
+{"id":"english-dev-24","language":"english","split":"development","text":"I do not have anyone who can help","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"helper_no"}
+{"id":"english-dev-25","language":"english","split":"development","text":"I want official assistance","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_official"}
+{"id":"english-dev-26","language":"english","split":"development","text":"I do not want assistance","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_declined"}
+{"id":"english-dev-27","language":"english","split":"development","text":"I want to try it myself","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"preference_self"}
+{"id":"english-dev-28","language":"english","split":"development","text":"yes open the government portal","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_consent"}
+{"id":"english-dev-29","language":"english","split":"development","text":"do not open the portal yet","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"portal_refusal"}
+{"id":"english-dev-30","language":"english","split":"development","text":"I completed this step","sourceType":"synthetic","nativeSpeakerReviewed":false,"task":"meaning","expected":"progress_done"}

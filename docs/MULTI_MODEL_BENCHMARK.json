@@ -1,0 +1,906 @@
+[
+  {
+    "candidate": "A_Baseline_Small_CPU_INT8",
+    "model_id": "Systran/faster-whisper-small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 4,
+    "beam_size": 3,
+    "cold_start_ms": 27008.87,
+    "memory_before_mb": 267.68,
+    "memory_after_load_mb": 606.6,
+    "peak_memory_mb": 628.5,
+    "samples_evaluated": 20,
+    "mean_wer": 0.7694,
+    "mean_cer": 0.2703,
+    "intent_accuracy": 0.9,
+    "slot_accuracy": 0.65,
+    "critical_negation_error_rate": 0,
+    "mean_latency_ms": 7044.37,
+    "p50_latency_ms": 8253.0,
+    "p95_latency_ms": 9522.78,
+    "max_latency_ms": 9770.36,
+    "sample_records": [
+      {
+        "id": "utt_01",
+        "ref": "मेरी पेंशन तीन महीने से नहीं आई",
+        "hyp": "मेरी पैंशन तीन महीने से नहीं आई।",
+        "wer": 0.1429,
+        "cer": 0.08,
+        "latency_ms": 5420.68,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_02",
+        "ref": "मेरी पेंशन नहीं आ रही है",
+        "hyp": "मेरी पंचन नहीं आरही है",
+        "wer": 0.5,
+        "cer": 0.1053,
+        "latency_ms": 2700.63,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_03",
+        "ref": "तीन महीने हो गए पैसा नहीं मिला",
+        "hyp": "तीन महीने होगै, पैसा नहीं मिला.",
+        "wer": 0.2857,
+        "cer": 0.125,
+        "latency_ms": 3284.39,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_04",
+        "ref": "पेंशन का पैसा बंद हो गया है",
+        "hyp": "पैंचन का पैसा बन्द होगया है",
+        "wer": 0.5714,
+        "cer": 0.1905,
+        "latency_ms": 3516.07,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_05",
+        "ref": "मुझे चार महीने से पेंशन नहीं मिली",
+        "hyp": "मुजे चार महीने से पंशन नहीं मिली.",
+        "wer": 0.2857,
+        "cer": 0.1111,
+        "latency_ms": 3193.5,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_06",
+        "ref": "मेरी वृद्धा पेंशन दो महीने से रुकी है",
+        "hyp": "मेरी विद्धा पैंशन दो महीने से रुकी है.",
+        "wer": 0.25,
+        "cer": 0.1,
+        "latency_ms": 8889.6,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_07",
+        "ref": "पांच महीने से पेंशन नहीं मिली है",
+        "hyp": "पाज महीने से पन्शन नहीं मिली है.",
+        "wer": 0.2857,
+        "cer": 0.1923,
+        "latency_ms": 9522.78,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_08",
+        "ref": "गया",
+        "hyp": "गे आ!",
+        "wer": 2.0,
+        "cer": 1.0,
+        "latency_ms": 7203.58,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_09",
+        "ref": "मैं पटना जिले से हूँ",
+        "hyp": "मैं पत्ना जिले से हूं",
+        "wer": 0.4,
+        "cer": 0.1875,
+        "latency_ms": 6699.23,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_10",
+        "ref": "भागलपुर से हूँ",
+        "hyp": "बहागल पूर से हूं",
+        "wer": 1.0,
+        "cer": 0.3333,
+        "latency_ms": 8703.69,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_11",
+        "ref": "दरभंगा जिला",
+        "hyp": "दर भंगा जिला",
+        "wer": 1.0,
+        "cer": 0.0,
+        "latency_ms": 8308.66,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_12",
+        "ref": "मुजफ्फरपुर",
+        "hyp": "मुज्या फर्पूर",
+        "wer": 2.0,
+        "cer": 0.5,
+        "latency_ms": 8707.47,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_13",
+        "ref": "नालंदा",
+        "hyp": "ना लन्दा",
+        "wer": 2.0,
+        "cer": 0.3333,
+        "latency_ms": 9770.36,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_14",
+        "ref": "पूर्णिया",
+        "hyp": "पूलिया",
+        "wer": 1.0,
+        "cer": 0.375,
+        "latency_ms": 9393.89,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_15",
+        "ref": "हाँ",
+        "hyp": "ठुछ",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 8407.48,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_16",
+        "ref": "नहीं",
+        "hyp": "नही",
+        "wer": 1.0,
+        "cer": 0.25,
+        "latency_ms": 9295.8,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_17",
+        "ref": "पता नहीं",
+        "hyp": "पता नहीं",
+        "wer": 0.0,
+        "cer": 0.0,
+        "latency_ms": 8253.0,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_18",
+        "ref": "मुझे पता नहीं",
+        "hyp": "मुजे पता नहीं",
+        "wer": 0.3333,
+        "cer": 0.0909,
+        "latency_ms": 8193.83,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_19",
+        "ref": "नहीं चेक किया",
+        "hyp": "नहीं चेक्या",
+        "wer": 0.6667,
+        "cer": 0.1818,
+        "latency_ms": 6090.07,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_20",
+        "ref": "हाँ सही है",
+        "hyp": "हा, सही हे",
+        "wer": 0.6667,
+        "cer": 0.25,
+        "latency_ms": 5332.75,
+        "intent_ok": true,
+        "slot_ok": true
+      }
+    ]
+  },
+  {
+    "candidate": "B_Optimized_Small_CPU_INT8",
+    "model_id": "Systran/faster-whisper-small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 6,
+    "beam_size": 1,
+    "cold_start_ms": 15515.33,
+    "memory_before_mb": 317.75,
+    "memory_after_load_mb": 645.65,
+    "peak_memory_mb": 658.41,
+    "samples_evaluated": 20,
+    "mean_wer": 0.7908,
+    "mean_cer": 0.2572,
+    "intent_accuracy": 0.9,
+    "slot_accuracy": 0.65,
+    "critical_negation_error_rate": 0,
+    "mean_latency_ms": 6661.14,
+    "p50_latency_ms": 7930.97,
+    "p95_latency_ms": 9184.95,
+    "max_latency_ms": 14967.11,
+    "sample_records": [
+      {
+        "id": "utt_01",
+        "ref": "मेरी पेंशन तीन महीने से नहीं आई",
+        "hyp": "मेरी पैंशन तीन महीने से नहीं आई आई.",
+        "wer": 0.2857,
+        "cer": 0.16,
+        "latency_ms": 8528.79,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_02",
+        "ref": "मेरी पेंशन नहीं आ रही है",
+        "hyp": "मेरी पंचन नहीं आद ही है",
+        "wer": 0.5,
+        "cer": 0.1579,
+        "latency_ms": 7930.97,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_03",
+        "ref": "तीन महीने हो गए पैसा नहीं मिला",
+        "hyp": "3 महीने होगगग, पैसा नहीं मिला.",
+        "wer": 0.4286,
+        "cer": 0.2917,
+        "latency_ms": 8381.93,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_04",
+        "ref": "पेंशन का पैसा बंद हो गया है",
+        "hyp": "पैंचन का पैसा बन्द होगे आपे.",
+        "wer": 0.7143,
+        "cer": 0.4286,
+        "latency_ms": 8105.27,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_05",
+        "ref": "मुझे चार महीने से पेंशन नहीं मिली",
+        "hyp": "मुजे चार महीने से पन्शन नहीं मिली",
+        "wer": 0.2857,
+        "cer": 0.1111,
+        "latency_ms": 14967.11,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_06",
+        "ref": "मेरी वृद्धा पेंशन दो महीने से रुकी है",
+        "hyp": "मेरी विद्धा पैंशन दो महीने से रुकी है.",
+        "wer": 0.25,
+        "cer": 0.1,
+        "latency_ms": 9184.95,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_07",
+        "ref": "पांच महीने से पेंशन नहीं मिली है",
+        "hyp": "पाज महीने से पन्चन नहीं मिली है.",
+        "wer": 0.2857,
+        "cer": 0.2308,
+        "latency_ms": 8314.74,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_08",
+        "ref": "गया",
+        "hyp": "गे आ!",
+        "wer": 2.0,
+        "cer": 1.0,
+        "latency_ms": 7474.39,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_09",
+        "ref": "मैं पटना जिले से हूँ",
+        "hyp": "मैं पट्ना जिले से हूं",
+        "wer": 0.4,
+        "cer": 0.125,
+        "latency_ms": 8451.8,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_10",
+        "ref": "भागलपुर से हूँ",
+        "hyp": "बहागल पूर से हूं",
+        "wer": 1.0,
+        "cer": 0.3333,
+        "latency_ms": 8183.5,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_11",
+        "ref": "दरभंगा जिला",
+        "hyp": "दर भंगा जिला",
+        "wer": 1.0,
+        "cer": 0.0,
+        "latency_ms": 7616.76,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_12",
+        "ref": "मुजफ्फरपुर",
+        "hyp": "मजज़फर पुर",
+        "wer": 2.0,
+        "cer": 0.3,
+        "latency_ms": 8089.9,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_13",
+        "ref": "नालंदा",
+        "hyp": "ना लन्दा",
+        "wer": 2.0,
+        "cer": 0.3333,
+        "latency_ms": 7240.88,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_14",
+        "ref": "पूर्णिया",
+        "hyp": "पूलिया",
+        "wer": 1.0,
+        "cer": 0.375,
+        "latency_ms": 4139.76,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_15",
+        "ref": "हाँ",
+        "hyp": "ठाँ",
+        "wer": 1.0,
+        "cer": 0.3333,
+        "latency_ms": 2835.63,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_16",
+        "ref": "नहीं",
+        "hyp": "नही",
+        "wer": 1.0,
+        "cer": 0.25,
+        "latency_ms": 2506.42,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_17",
+        "ref": "पता नहीं",
+        "hyp": "पता नहीं",
+        "wer": 0.0,
+        "cer": 0.0,
+        "latency_ms": 2433.63,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_18",
+        "ref": "मुझे पता नहीं",
+        "hyp": "मुजे पता नहीं",
+        "wer": 0.3333,
+        "cer": 0.0909,
+        "latency_ms": 2588.29,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_19",
+        "ref": "नहीं चेक किया",
+        "hyp": "नहीं चेख या",
+        "wer": 0.6667,
+        "cer": 0.2727,
+        "latency_ms": 2613.02,
+        "intent_ok": true,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_20",
+        "ref": "हाँ सही है",
+        "hyp": "हा, सही हे",
+        "wer": 0.6667,
+        "cer": 0.25,
+        "latency_ms": 3635.09,
+        "intent_ok": true,
+        "slot_ok": true
+      }
+    ]
+  },
+  {
+    "candidate": "C_Optimized_Base_CPU_INT8",
+    "model_id": "Systran/faster-whisper-base",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 6,
+    "beam_size": 1,
+    "cold_start_ms": 8502.81,
+    "memory_before_mb": 354.71,
+    "memory_after_load_mb": 497.02,
+    "peak_memory_mb": 493.59,
+    "samples_evaluated": 20,
+    "mean_wer": 1.2167,
+    "mean_cer": 1.0353,
+    "intent_accuracy": 0.35,
+    "slot_accuracy": 0.2,
+    "critical_negation_error_rate": 0.05,
+    "mean_latency_ms": 2747.76,
+    "p50_latency_ms": 2579.99,
+    "p95_latency_ms": 3661.41,
+    "max_latency_ms": 4236.42,
+    "sample_records": [
+      {
+        "id": "utt_01",
+        "ref": "मेरी पेंशन तीन महीने से नहीं आई",
+        "hyp": "میری پینچن ٹین محیننے سے نحیائی",
+        "wer": 1.0,
+        "cer": 1.04,
+        "latency_ms": 3433.33,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_02",
+        "ref": "मेरी पेंशन नहीं आ रही है",
+        "hyp": "میری بینچن نہیں آڈا ہی ہے",
+        "wer": 1.0,
+        "cer": 1.0526,
+        "latency_ms": 2625.41,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_03",
+        "ref": "तीन महीने हो गए पैसा नहीं मिला",
+        "hyp": "THIN MAHIN EHO GAY, PASAN NEMILA",
+        "wer": 1.0,
+        "cer": 1.125,
+        "latency_ms": 2526.48,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_04",
+        "ref": "पेंशन का पैसा बंद हो गया है",
+        "hyp": "Pension کا پیسہ بند ہو گیا ہے",
+        "wer": 1.0,
+        "cer": 1.0952,
+        "latency_ms": 2203.78,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_05",
+        "ref": "मुझे चार महीने से पेंशन नहीं मिली",
+        "hyp": "مجھے چار محینے سے پنشن نہیں ملی",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 2613.37,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_06",
+        "ref": "मेरी वृद्धा पेंशन दो महीने से रुकी है",
+        "hyp": "میری ردھا پینشن دو محینے سے روکی ہے",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 2336.03,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_07",
+        "ref": "पांच महीने से पेंशन नहीं मिली है",
+        "hyp": "5 Mahine سے Benchhan Nahimili",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 2184.73,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_08",
+        "ref": "गया",
+        "hyp": "Gya",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 2236.05,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_09",
+        "ref": "मैं पटना जिले से हूँ",
+        "hyp": "میںا پتنا زلے سے ہوں",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 2540.91,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_10",
+        "ref": "भागलपुर से हूँ",
+        "hyp": "بھاجل پور سے ہوں",
+        "wer": 1.3333,
+        "cer": 1.0833,
+        "latency_ms": 2395.91,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_11",
+        "ref": "दरभंगा जिला",
+        "hyp": "در پھنگزلہ",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 2372.62,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_12",
+        "ref": "मुजफ्फरपुर",
+        "hyp": "مجفار پور",
+        "wer": 2.0,
+        "cer": 1.0,
+        "latency_ms": 2579.99,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_13",
+        "ref": "नालंदा",
+        "hyp": "Na Landa",
+        "wer": 2.0,
+        "cer": 1.1667,
+        "latency_ms": 2328.48,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_14",
+        "ref": "पूर्णिया",
+        "hyp": "Bhoom Lia",
+        "wer": 2.0,
+        "cer": 1.0,
+        "latency_ms": 3281.02,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_15",
+        "ref": "हाँ",
+        "hyp": "ha",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 3661.41,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_16",
+        "ref": "नहीं",
+        "hyp": "na hi",
+        "wer": 2.0,
+        "cer": 1.0,
+        "latency_ms": 3643.19,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_17",
+        "ref": "पता नहीं",
+        "hyp": "Patanahi",
+        "wer": 1.0,
+        "cer": 1.1429,
+        "latency_ms": 2447.36,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_18",
+        "ref": "मुझे पता नहीं",
+        "hyp": "مجھے پتانا ہی",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 2715.91,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_19",
+        "ref": "नहीं चेक किया",
+        "hyp": "نحن چکیا",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 2592.81,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_20",
+        "ref": "हाँ सही है",
+        "hyp": "hāsa hihe",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 4236.42,
+        "intent_ok": false,
+        "slot_ok": true
+      }
+    ]
+  },
+  {
+    "candidate": "D_Optimized_Tiny_CPU_INT8",
+    "model_id": "Systran/faster-whisper-tiny",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 6,
+    "beam_size": 1,
+    "cold_start_ms": 7729.92,
+    "memory_before_mb": 370.3,
+    "memory_after_load_mb": 472.62,
+    "peak_memory_mb": 472.8,
+    "samples_evaluated": 20,
+    "mean_wer": 1.15,
+    "mean_cer": 1.1503,
+    "intent_accuracy": 0.35,
+    "slot_accuracy": 0.2,
+    "critical_negation_error_rate": 0.05,
+    "mean_latency_ms": 534.54,
+    "p50_latency_ms": 514.96,
+    "p95_latency_ms": 776.96,
+    "max_latency_ms": 811.96,
+    "sample_records": [
+      {
+        "id": "utt_01",
+        "ref": "मेरी पेंशन तीन महीने से नहीं आई",
+        "hyp": "美麗",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 811.96,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_02",
+        "ref": "मेरी पेंशन नहीं आ रही है",
+        "hyp": "美麗 Bin channu nihinyaara hihe",
+        "wer": 1.0,
+        "cer": 1.3158,
+        "latency_ms": 488.25,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_03",
+        "ref": "तीन महीने हो गए पैसा नहीं मिला",
+        "hyp": "3 Mahineho Gaye, Paisan Mahimila",
+        "wer": 1.0,
+        "cer": 1.1667,
+        "latency_ms": 474.56,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_04",
+        "ref": "पेंशन का पैसा बंद हो गया है",
+        "hyp": "Pension's money has been completed.",
+        "wer": 1.0,
+        "cer": 1.4762,
+        "latency_ms": 525.08,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_05",
+        "ref": "मुझे चार महीने से पेंशन नहीं मिली",
+        "hyp": "Moji Charmahine se pension na Himili",
+        "wer": 1.0,
+        "cer": 1.1481,
+        "latency_ms": 509.42,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_06",
+        "ref": "मेरी वृद्धा पेंशन दो महीने से रुकी है",
+        "hyp": "My Redh Dha Pension 2 Mahine Seroki is",
+        "wer": 1.0,
+        "cer": 1.0333,
+        "latency_ms": 600.1,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_07",
+        "ref": "पांच महीने से पेंशन नहीं मिली है",
+        "hyp": "Bath Mahinesi Ben Shanahimili hit",
+        "wer": 1.0,
+        "cer": 1.1154,
+        "latency_ms": 686.59,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_08",
+        "ref": "गया",
+        "hyp": "Geha",
+        "wer": 1.0,
+        "cer": 1.3333,
+        "latency_ms": 492.04,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_09",
+        "ref": "मैं पटना जिले से हूँ",
+        "hyp": "Meapatna zilisei",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 544.48,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_10",
+        "ref": "भागलपुर से हूँ",
+        "hyp": "Baagalpur Seho",
+        "wer": 1.0,
+        "cer": 1.0833,
+        "latency_ms": 416.9,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_11",
+        "ref": "दरभंगा जिला",
+        "hyp": "Dhar Bangazila",
+        "wer": 1.0,
+        "cer": 1.3,
+        "latency_ms": 486.13,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_12",
+        "ref": "मुजफ्फरपुर",
+        "hyp": "Moi jafar pur",
+        "wer": 3.0,
+        "cer": 1.1,
+        "latency_ms": 522.76,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_13",
+        "ref": "नालंदा",
+        "hyp": "Naalanda",
+        "wer": 1.0,
+        "cer": 1.3333,
+        "latency_ms": 421.82,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_14",
+        "ref": "पूर्णिया",
+        "hyp": "Bu Nia",
+        "wer": 2.0,
+        "cer": 1.0,
+        "latency_ms": 396.26,
+        "intent_ok": true,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_15",
+        "ref": "हाँ",
+        "hyp": "Aha!",
+        "wer": 1.0,
+        "cer": 1.3333,
+        "latency_ms": 434.23,
+        "intent_ok": false,
+        "slot_ok": true
+      },
+      {
+        "id": "utt_16",
+        "ref": "नहीं",
+        "hyp": "Nahi",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 440.55,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_17",
+        "ref": "पता नहीं",
+        "hyp": "Pata nahi",
+        "wer": 1.0,
+        "cer": 1.1429,
+        "latency_ms": 518.8,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_18",
+        "ref": "मुझे पता नहीं",
+        "hyp": "Moji Patana",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 628.88,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_19",
+        "ref": "नहीं चेक किया",
+        "hyp": "Nehichya kya",
+        "wer": 1.0,
+        "cer": 1.0,
+        "latency_ms": 514.96,
+        "intent_ok": false,
+        "slot_ok": false
+      },
+      {
+        "id": "utt_20",
+        "ref": "हाँ सही है",
+        "hyp": "hasahi hit",
+        "wer": 1.0,
+        "cer": 1.125,
+        "latency_ms": 776.96,
+        "intent_ok": false,
+        "slot_ok": true
+      }
+    ]
+  },
+  {
+    "candidate": "E_GPU_Optimized_Small_CUDA_FP16",
+    "model_id": "Systran/faster-whisper-small",
+    "device": "cuda",
+    "compute_type": "float16",
+    "error": "Library cublas64_12.dll is not found or cannot be loaded",
+    "supported": false
+  }
+]

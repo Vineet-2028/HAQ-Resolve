@@ -1,0 +1,51 @@
+{
+  "source_type": "synthetic_windows_speech",
+  "human_speaker": false,
+  "provider": "faster_whisper",
+  "model_id": "Systran/faster-whisper-small",
+  "language_hint": "en",
+  "runs": [
+    {
+      "id": "complaint-duration-negation",
+      "speaker": "Microsoft Zira Desktop (en-US)",
+      "prompt": "My pension has not arrived for two months. I live in Patna.",
+      "transcript": "My pension has not arrived for two months. I live in Putna.",
+      "detected_language": "en",
+      "audio_duration_seconds": 4.969,
+      "client_round_trip_ms": 3810.39,
+      "service_total_ms": 3507,
+      "inference_ms": 3425.89,
+      "request_id": "4db82947-4e90-4261-a9a2-29fbfe773be6"
+    },
+    {
+      "id": "payment-status-negation",
+      "speaker": "Microsoft Zira Desktop (en-US)",
+      "prompt": "I have not checked the payment status.",
+      "transcript": "I have not checked the payment status",
+      "detected_language": "en",
+      "audio_duration_seconds": 2.719,
+      "client_round_trip_ms": 2716.69,
+      "service_total_ms": 2682,
+      "inference_ms": 2668.42,
+      "request_id": "4277813d-8e64-46b5-b88e-31c14eaf5f95"
+    },
+    {
+      "id": "helper-website-route",
+      "speaker": "Microsoft Zira Desktop (en-US)",
+      "prompt": "My son nearby can help me use the official website.",
+      "transcript": "My son nearby can help me use the official website.",
+      "detected_language": "en",
+      "audio_duration_seconds": 3.809,
+      "client_round_trip_ms": 1557.89,
+      "service_total_ms": 1529,
+      "inference_ms": 1517.42,
+      "request_id": "7ad56fb7-d296-4756-95ca-0565ffb7bbc9"
+    }
+  ],
+  "limitations": [
+    "Three synthetic English clips only; no human microphone or Hindi audio evidence.",
+    "ASR changed Patna to Putna; no district was inferred from that uncertain transcript.",
+    "Temporary source WAV files were deleted after localhost transcription.",
+    "No end-to-end Hindi TTS first-audio or complete turn latency could be measured because no Hindi voice provider is available locally."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "haq-resolve",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HAQ Resolve — Voice-first civic assistance prototype for Bihar social-security pension beneficiaries.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "postbuild": "node -e \"const fs=require('fs'); const out=process.env.HAQ_NEXT_DIST_DIR||'.next'; if(fs.existsSync(out+'/static')&&fs.existsSync(out+'/standalone')){fs.cpSync(out+'/static',out+'/standalone/.next/static',{recursive:true});} if(fs.existsSync('public')&&fs.existsSync(out+'/standalone')){fs.cpSync('public',out+'/standalone/public',{recursive:true});}\"",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "language:evaluate": "vite-node scripts/evaluate-language-corpus.ts",
+    "language:evaluate:independent": "vite-node scripts/evaluate-independent-language-corpus.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "eslint": "^9.25.0",
+    "eslint-config-next": "^15.5.0",
+    "jsdom": "^26.1.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.0"
+  }
+}

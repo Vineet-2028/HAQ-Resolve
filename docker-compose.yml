@@ -1,0 +1,50 @@
+services:
+  speech-service:
+    build:
+      context: ./services/speech-service
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:${HAQ_SPEECH_PORT:-8000}:8000"
+    environment:
+      - ASR_BACKEND=faster_whisper
+      - WHISPER_MODEL_ID=Systran/faster-whisper-small
+      - WHISPER_DEVICE=cpu
+      - WHISPER_COMPUTE_TYPE=int8
+      - ALLOWED_ORIGINS=http://localhost:${HAQ_WEB_PORT:-3000}
+      - HF_HOME=/root/.cache/huggingface
+    volumes:
+      - hf_model_cache:/root/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8000/health'); d=json.load(r); raise SystemExit(0 if d.get('model_status') == 'ready' else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    restart: unless-stopped
+
+  haq-resolve:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:${HAQ_WEB_PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - HOSTNAME=0.0.0.0
+      - SPEECH_SERVICE_URL=http://speech-service:8000
+    depends_on:
+      speech-service:
+        # Keep text guidance usable while Faster Whisper downloads/loads its model.
+        # The frontend checks speech readiness separately before offering ASR.
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    restart: unless-stopped
+
+volumes:
+  hf_model_cache:

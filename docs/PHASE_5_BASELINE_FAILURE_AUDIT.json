@@ -1,0 +1,1321 @@
+{
+  "baselineId": "phase5-original-diagnostic-v1",
+  "frozenHeldoutPath": "data/language-evaluation/v1/heldout.jsonl",
+  "frozenHeldoutSha256": "84EA58C786579AE3C34201CA6892E56947D23ABC04D478743A78A4DCA6719F55",
+  "baselineResultsPath": "data/language-evaluation/v1/baseline-results.json",
+  "baselineOverall": {
+    "correct": 15,
+    "total": 40,
+    "accuracy": 0.375
+  },
+  "limitations": "All 40 expected labels and utterances were synthetic and not native-speaker reviewed. This is a parser diagnostic set, not independent language generalization evidence. The recorded context is the test harness context; production workflow state was not seeded.",
+  "failedCaseCount": 25,
+  "failures": [
+    {
+      "id": "hi-ho-04",
+      "language": "hindi",
+      "split": "heldout",
+      "text": "मेरे साथ मदद करने वाला कोई नहीं है",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "helper",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "helper",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": true,
+          "answer": "no",
+          "ambiguous": false
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "hindi"
+        ]
+      },
+      "failedSemanticComponents": [
+        "helper entity",
+        "availability/absence relation"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Missing lexical coverage / helper scope",
+      "generalizableCorrection": "Compose helper entity plus scoped unavailable marker; do not treat a generic no as helper state.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "en-ho-01",
+      "language": "hinglish",
+      "split": "heldout",
+      "text": "pension ki kist do mahine se atki hai",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "complaint",
+      "expected": "delayed_pension",
+      "actual": "unknown",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "complaint",
+        "expected": "delayed_pension"
+      },
+      "actualInterpretation": {
+        "taskResult": "unknown",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": true
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": 2,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": true
+        },
+        "matchedMeanings": [],
+        "languageCandidates": []
+      },
+      "failedSemanticComponents": [
+        "complaint intent",
+        "duration"
+      ],
+      "negationBehavior": "not applicable",
+      "rootCauseCategory": "Missing lexical and compositional pattern",
+      "generalizableCorrection": "Combine pension/installment subject, duration, and stuck/delayed event cues; duration was detected but complaint composition failed.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "en-ho-03",
+      "language": "hinglish",
+      "split": "heldout",
+      "text": "mobile chalana mushkil lagta hai",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "digital",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "digital",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [],
+        "languageCandidates": []
+      },
+      "failedSemanticComponents": [
+        "mobile/online task",
+        "difficulty/capability predicate"
+      ],
+      "negationBehavior": "not applicable",
+      "rootCauseCategory": "Missing transliteration / predicate relation",
+      "generalizableCorrection": "Recognize phone + task + difficulty as a capability limitation with conflict checks.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "en-ho-04",
+      "language": "hinglish",
+      "split": "heldout",
+      "text": "mera koi trusted helper nahi hai",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "helper",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "helper",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": true,
+          "answer": "no",
+          "ambiguous": false
+        },
+        "assistance": {
+          "preference": "helper"
+        },
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "hinglish"
+        ]
+      },
+      "failedSemanticComponents": [
+        "helper entity",
+        "availability/absence relation"
+      ],
+      "negationBehavior": "not applicable",
+      "rootCauseCategory": "Missing lexical coverage / negation scope",
+      "generalizableCorrection": "Compose helper entity, possessive/availability, and no marker across mixed Hindi-English tokens.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "bho-ho-01",
+      "language": "bhojpuri",
+      "split": "heldout",
+      "text": "हमार पेंशन कई महीना से नइखे आइल",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "complaint",
+      "expected": "delayed_pension",
+      "actual": "unknown",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "complaint",
+        "expected": "delayed_pension"
+      },
+      "actualInterpretation": {
+        "taskResult": "unknown",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": true
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": true
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "bhojpuri"
+        ]
+      },
+      "failedSemanticComponents": [
+        "complaint intent",
+        "duration"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Missing inflection and negated payment event",
+      "generalizableCorrection": "Compose pension + duration + non-receipt predicate; preserve dialect negation. Needs fluent-speaker validation.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "bho-ho-04",
+      "language": "bhojpuri",
+      "split": "heldout",
+      "text": "हमरा साथ देवे वाला केहू नइखे",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "helper",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "helper",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "bhojpuri"
+        ]
+      },
+      "failedSemanticComponents": [
+        "helper entity",
+        "availability/absence relation"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Missing lexical coverage / negation scope",
+      "generalizableCorrection": "Compose assistance relation and scoped absence marker; validate candidate Bhojpuri forms with fluent speakers.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "mai-ho-01",
+      "language": "maithili",
+      "split": "heldout",
+      "text": "हमर पेंशन दू मास सँ नै भेटल",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "complaint",
+      "expected": "delayed_pension",
+      "actual": "unknown",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "complaint",
+        "expected": "delayed_pension"
+      },
+      "actualInterpretation": {
+        "taskResult": "unknown",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": true
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": true
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili",
+          "angika",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "complaint intent"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Number/unit and negated event coverage",
+      "generalizableCorrection": "Support the candidate number, month/postposition, and non-receipt predicate independently; review expected phrase with a Maithili speaker.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "mai-ho-02",
+      "language": "maithili",
+      "split": "heldout",
+      "text": "भुगतानक स्थिति एखन धरि नहि तकलहुँ",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "status",
+      "expected": "no",
+      "actual": "ambiguous",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "status",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "ambiguous",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili"
+        ]
+      },
+      "failedSemanticComponents": [
+        "status subject/action",
+        "negation scope"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Status action inflection / negation",
+      "generalizableCorrection": "Recognize status subject + negated viewing/checking action despite inflection; validate expected dialect wording.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "mai-ho-03",
+      "language": "maithili",
+      "split": "heldout",
+      "text": "मोबाइल पर काज करब कठिन लगैत अछि",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "digital",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "digital",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [],
+        "languageCandidates": []
+      },
+      "failedSemanticComponents": [
+        "mobile/online task",
+        "difficulty/capability predicate"
+      ],
+      "negationBehavior": "not applicable",
+      "rootCauseCategory": "Capability predicate vocabulary",
+      "generalizableCorrection": "Compose mobile + task + difficulty; validate candidate predicates before public language claims.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "mai-ho-04",
+      "language": "maithili",
+      "split": "heldout",
+      "text": "हमरा संग मदद करय लेल केओ नहि अछि",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "helper",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "helper",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili"
+        ]
+      },
+      "failedSemanticComponents": [
+        "helper entity",
+        "availability/absence relation"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Helper syntax / lexical coverage",
+      "generalizableCorrection": "Recognize helper relation + absence while preserving scope; requires fluent-speaker review.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "mag-ho-01",
+      "language": "magahi",
+      "split": "heldout",
+      "text": "हमर पेंशन दू महीना से नय मिलल",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "complaint",
+      "expected": "delayed_pension",
+      "actual": "unknown",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "complaint",
+        "expected": "delayed_pension"
+      },
+      "actualInterpretation": {
+        "taskResult": "unknown",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": true
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": true
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "magahi",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "complaint intent"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Regional number and negated event coverage",
+      "generalizableCorrection": "Add number/unit and non-receipt slots independently; review wording with a Magahi speaker.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "mag-ho-02",
+      "language": "magahi",
+      "split": "heldout",
+      "text": "पेमेंट के हाल अबहीं तक नय देखनी",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "status",
+      "expected": "no",
+      "actual": "ambiguous",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "status",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "ambiguous",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "magahi",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "status subject/action",
+        "negation scope"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Status action inflection / negation",
+      "generalizableCorrection": "Compose status subject + negated check action; validate candidate inflection.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "mag-ho-03",
+      "language": "magahi",
+      "split": "heldout",
+      "text": "मोबाइल से काम करे में परेशानी होवऽ हई",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "digital",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "digital",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [],
+        "languageCandidates": []
+      },
+      "failedSemanticComponents": [
+        "mobile/online task",
+        "difficulty/capability predicate"
+      ],
+      "negationBehavior": "not applicable",
+      "rootCauseCategory": "Capability predicate vocabulary",
+      "generalizableCorrection": "Compose phone + task + difficulty; validate candidate forms with fluent speakers.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "mag-ho-04",
+      "language": "magahi",
+      "split": "heldout",
+      "text": "हमरा सहारा देवे खातिर परिवार के कोई सदस्य उपलब्ध नइखे",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "helper",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "helper",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "bhojpuri"
+        ]
+      },
+      "failedSemanticComponents": [
+        "helper entity",
+        "availability/absence relation"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "needs manual review",
+      "generalizableCorrection": "Review manually; do not change the parser based on this case alone.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "ang-ho-01",
+      "language": "angika",
+      "split": "heldout",
+      "text": "हमर पेंशन दू महीना स नै मिललै",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "complaint",
+      "expected": "delayed_pension",
+      "actual": "unknown",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "complaint",
+        "expected": "delayed_pension"
+      },
+      "actualInterpretation": {
+        "taskResult": "unknown",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": true
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": true
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili",
+          "angika",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "complaint intent"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Regional number/unit and negated event coverage",
+      "generalizableCorrection": "Compose duration and non-receipt slots without requiring a full phrase; validate dialect morphology.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "ang-ho-02",
+      "language": "angika",
+      "split": "heldout",
+      "text": "पेमेंट के हाल एखन तक नै देखलियै",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "status",
+      "expected": "no",
+      "actual": "ambiguous",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "status",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "ambiguous",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili",
+          "angika",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "status subject/action",
+        "negation scope"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Status action inflection / negation",
+      "generalizableCorrection": "Compose status subject + negated view action; validate candidate verb form.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "ang-ho-04",
+      "language": "angika",
+      "split": "heldout",
+      "text": "हमरा मदद करै वाला कोई नै छै",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "helper",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "helper",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili",
+          "angika",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "helper entity",
+        "availability/absence relation"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Helper syntax / negation marker",
+      "generalizableCorrection": "Recognize helper + absence marker while preserving scope; validate forms with a fluent Angika speaker.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "baj-ho-01",
+      "language": "bajjika",
+      "split": "heldout",
+      "text": "हमर पेंशन दू महीना से नै मिलल",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "complaint",
+      "expected": "delayed_pension",
+      "actual": "unknown",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "complaint",
+        "expected": "delayed_pension"
+      },
+      "actualInterpretation": {
+        "taskResult": "unknown",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": true
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": true
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili",
+          "angika",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "complaint intent"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Regional number/unit and negated event coverage",
+      "generalizableCorrection": "Compose duration and non-receipt slots; validate candidate forms with a fluent Bajjika speaker.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "baj-ho-02",
+      "language": "bajjika",
+      "split": "heldout",
+      "text": "पेमेंट स्टेटस एखन तक नै देखनी",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "status",
+      "expected": "no",
+      "actual": "ambiguous",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "status",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "ambiguous",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili",
+          "angika",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "status subject/action",
+        "negation scope"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Status action inflection / negation",
+      "generalizableCorrection": "Compose status subject + negated view action; validate candidate morphology.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "baj-ho-03",
+      "language": "bajjika",
+      "split": "heldout",
+      "text": "मोबाइल चलावे में हमरा कठिनाई होइत",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "digital",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "digital",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [],
+        "languageCandidates": []
+      },
+      "failedSemanticComponents": [
+        "mobile/online task",
+        "difficulty/capability predicate"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Capability predicate vocabulary",
+      "generalizableCorrection": "Compose phone + task + difficulty; validate candidate wording before treating as language evidence.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "baj-ho-04",
+      "language": "bajjika",
+      "split": "heldout",
+      "text": "हमरा भरोसे के मददगार केओ नै छै",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "helper",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "helper",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "maithili",
+          "angika",
+          "bajjika"
+        ]
+      },
+      "failedSemanticComponents": [
+        "helper entity",
+        "availability/absence relation"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "Helper entity and absence scope",
+      "generalizableCorrection": "Recognize trusted-helper concept plus absence; validate the candidate phrase with a fluent speaker.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "en-ho-02b",
+      "language": "english",
+      "split": "heldout",
+      "text": "I have not checked the payment status yet",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "status",
+      "expected": "no",
+      "actual": "ambiguous",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "status",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "ambiguous",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [],
+        "languageCandidates": []
+      },
+      "failedSemanticComponents": [
+        "status subject/action",
+        "negation scope"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "English tense/negation construction",
+      "generalizableCorrection": "Recognize have-not checked as a negated status action; do not infer any other negative fact.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "en-ho-03b",
+      "language": "english",
+      "split": "heldout",
+      "text": "Using my phone for online tasks is difficult",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "digital",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "digital",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [],
+        "languageCandidates": []
+      },
+      "failedSemanticComponents": [
+        "mobile/online task",
+        "difficulty/capability predicate"
+      ],
+      "negationBehavior": "not applicable",
+      "rootCauseCategory": "English capability predicate vocabulary",
+      "generalizableCorrection": "Compose phone/online-task subject and difficulty predicate as capability=no.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "en-ho-04b",
+      "language": "english",
+      "split": "heldout",
+      "text": "There is no trusted person available to assist me",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "helper",
+      "expected": "no",
+      "actual": "unrecognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "helper",
+        "expected": "no"
+      },
+      "actualInterpretation": {
+        "taskResult": "unrecognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": false
+        },
+        "status": {
+          "recognized": true,
+          "answer": "no",
+          "ambiguous": false
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": true,
+          "ambiguous": false
+        },
+        "matchedMeanings": [
+          "no"
+        ],
+        "languageCandidates": [
+          "english"
+        ]
+      },
+      "failedSemanticComponents": [
+        "helper entity",
+        "availability/absence relation"
+      ],
+      "negationBehavior": "not resolved; no opposite fact was safely extracted",
+      "rootCauseCategory": "English helper availability scope",
+      "generalizableCorrection": "Recognize no trusted person available to assist as helper=no, not generic status=no.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    },
+    {
+      "id": "en-ho-05b",
+      "language": "english",
+      "split": "heldout",
+      "text": "The bus was late this morning",
+      "sourceType": "synthetic",
+      "nativeSpeakerReviewed": false,
+      "task": "unrelated",
+      "expected": "unrelated",
+      "actual": "recognized",
+      "conversationContext": "No prior turns or seeded case facts; this was evaluated as a standalone utterance.",
+      "expectedIntentAndFacts": {
+        "task": "unrelated",
+        "expected": "unrelated"
+      },
+      "actualInterpretation": {
+        "taskResult": "recognized",
+        "complaint": {
+          "recognized": false,
+          "issueCategory": "unknown",
+          "ambiguous": true
+        },
+        "status": {
+          "recognized": false,
+          "answer": null,
+          "ambiguous": true
+        },
+        "assistance": {},
+        "paymentOutcome": null,
+        "facts": {
+          "issueCategory": null,
+          "delayMonths": null,
+          "paymentStatusChecked": null,
+          "reportedPaymentOutcome": null,
+          "unrelated": false,
+          "ambiguous": true
+        },
+        "matchedMeanings": [],
+        "languageCandidates": []
+      },
+      "failedSemanticComponents": [
+        "unrelated/domain gating"
+      ],
+      "negationBehavior": "not applicable",
+      "rootCauseCategory": "Overbroad context interpretation / false positive",
+      "generalizableCorrection": "Require a pension/payment subject before interpreting generic late as pension delay; unrelated late events should remain unrelated.",
+      "oracleReview": "Expected label and regional wording are synthetic and have not been reviewed by a fluent/native speaker; treat as diagnostic until reviewed."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Git / dependencies / generated web builds
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.turbo/
+.vercel/
+
+# Python dependencies / caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local model caches / large weights
+.cache/
+.huggingface/
+models/
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Private local artifacts / project checkpoints
+checkpoints/
+backups/
+backup/
+.judge-runtime-source*/
+benchmark-results/
+datasets/
+.tools/
+data/voice-evaluation/
+*.log
+*.tmp
+*.bak
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.sqlite
+*.sqlite3
+*.db
+
+# OS / IDE / personal
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Additional Next.js build output directories
+.next*/
+.phase*build*/
+
+# Generated caches
+*.pack
+*.tsbuildinfo
+
+# Local evaluation artifacts
+data/voice-evaluation/
+
+# Source-only release: phase-specific generated outputs
+.next*/
+.phase*build*/
+*.pack
+*.tsbuildinfo
+
+# Source-only release: phase-specific generated outputs
+.next*/
+.phase*build*/
+*.pack
+*.tsbuildinfo
+
+# Source-only release: phase-specific generated outputs
+.next*/
+.phase*build*/
+*.pack
+*.tsbuildinfo
